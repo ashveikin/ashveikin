@@ -1,7 +1,7 @@
 #### Blog/Portfolio
 
 [ashveikin.github.io](https://ashveikin.github.io)
-<a href="[https://example.com](https://ashveikin.github.io)" target="_blank" rel="noopener noreferrer">ashveikin.github.io</a>
+<a href="https://ashveikin.github.io" target="_blank" rel="noopener noreferrer">ashveikin.github.io</a>
 
 #### Contributions
 
