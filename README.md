@@ -9,4 +9,4 @@
 - **[add apac test](https://github.com/ashveikin/FFmpeg/commit/5e069cf8fe41de689f4efc603e8428279950d7b2)** - Added regression test for the apac decoder and demuxer
 - **[add tests for amplify filter](https://github.com/ashveikin/FFmpeg/commit/e211ef85b4ad8df638bd0c596d019569a7011757)** - Added regression test for the amplify video filter
 - **[add test for cfhd](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/25527)** - Added parity test for GoPro CineForm video codec
-- **[fix trac ticket #11586](https://github.com/ashveikin/FFmpeg/commit/80fdf37806073ac99f255edf2266a916a5005df8)** - Fix decoder producing blocky artifacts because of wrong dv_profile selection
+- **[fix trac ticket](https://github.com/ashveikin/FFmpeg/commit/80fdf37806073ac99f255edf2266a916a5005df8)** **[#11586](https://trac.ffmpeg.org/ticket/11586)** - Fix decoder producing blocky artifacts because of wrong dv_profile selection
